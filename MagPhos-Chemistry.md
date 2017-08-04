@@ -44,7 +44,7 @@ Sand is used as a filler
 
 SAFETY: Fumed silica become readily airborne and is dangerous to breathe.
 
-
+# Putting it all together
 
 
 # References
