@@ -3,12 +3,12 @@ The basic chemistry reacts aqueous suspended magnesia (aka magnesium oxide, or M
 `MgO + XH2PO4 + nH2O --> MgX(PO4)2 qH2O`
 
 where X is an acid phosphate element, typically either potassium (K) or hydrogen (H)
-      n moles of water is between 2 and 5
-      q moles of hydrate is between 1 and 6
+ and n moles of water is between 2 and 5
+ and q moles of hydrate is between 1 and 6
 
 
 # Magnesia
-The magnesia is calcined 325 mesh powder, nominally. It is suspended in water with emulsifying agents (fumed silica and xantham gum) at about 1-2%.
+The magnesia is calcined 325 mesh powder, nominally. Other powder sizes may also work. It is suspended in water with emulsifying agents (fumed silica and xantham gum) at about 1-2%.
 
 MW: 40 g/mol
 
@@ -29,7 +29,20 @@ MW: 136 g/mol
 
 SAFETY: MKP is a weak acid and a powder.  It does not tend to become airborne, but can irritate the skin. It is also an FDA approved food additive, used in Gatorade.
 
+# Water
+Water (aka H2O) is used as the medium for transporting the main reactants and is also a reactant itself, forming a hydrate in the product mineralization. 
 
+MW: 18 g/mol
 
+SAFETY: Don't drown.
+
+# Other Additives
+Fumed silica works well to control viscosity.
+Xantham gum works well as an emulsifier.
+Sand is used as a filler
+
+SAFETY: Fumed silica become readily airborne and is dangerous to breathe.
+
+# References
 The chemistry of magnesium (and other) phosphate ceramics is described quite well in Dr. Wagh's book:
 _Wagh, Arun. "Chemically Bonded Phosphate Ceramics". Elsevier 2016._
