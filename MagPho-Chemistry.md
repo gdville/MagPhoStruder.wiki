@@ -2,7 +2,7 @@ The basic chemistry reacts aqueous suspended magnesia (aka magnesium oxide, or M
 
 `MgO + XH2PO4 + nH2O --> MgX(PO4)2 qH2O`
 
-where X is an acid phosphate element, typically either potassium (K) or hydrogen (H)
+where X is an acid phosphate element, typically either potassium (K) or hydrogen (H) 
  and n moles of water is between 2 and 5
  and q moles of hydrate is between 1 and 6
 
