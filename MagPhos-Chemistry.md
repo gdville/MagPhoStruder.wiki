@@ -45,7 +45,7 @@ Sand is used as a filler
 SAFETY: Fumed silica become readily airborne and is dangerous to breathe.
 
 # Putting it Together
-
+![Recipe Space](https://github.com/gdville/MagPhoStruder/blob/master/Images/MPC_RecipeSpace.PNG)
 
 # References
 The chemistry of magnesium (and other) phosphate ceramics is described quite well in Dr. Wagh's book:
